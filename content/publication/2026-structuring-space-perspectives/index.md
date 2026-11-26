@@ -6,9 +6,9 @@ authors:
 - Agnese Daffara
 - Sebastian Pado
 - Tanise Ceron
-date: '2026-10-10'
+date: '2026-11-01'
 doi: ''
-publishDate: '2026-12-20'
+publishDate: '2026-11-01'
 publication_types:
 - '2'
 publication: Transactions of the Association for Computational Linguistics, to appear
@@ -23,7 +23,7 @@ tags:
 - frames
 categories: []
 featured: false
-url_pdf: https://arxiv.org/pdf/2608.12113v1
+url_pdf: https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.827/140012/Structuring-the-Space-of-Perspectives
 url_code: ''
 url_dataset: ''
 url_poster: ''
