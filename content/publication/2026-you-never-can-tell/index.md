@@ -11,7 +11,7 @@ publication_types:
 - '1'
 publication: 'Proceedings of the 10th Workshop on Online Abuse and Harms (WOAH)'
 publication_short: 'WOAH 2026'
-abstract: 'We present the first survey study of German-language counterspeech in
+abstract: We present the first survey study of German-language counterspeech in
   an Austrian context, where participants ranked LLM-generated responses to
   offensive comments involving xenophobia, sexual objectification, and political
   incivility. We compare generations from five state-of-the-art LLMs and
@@ -21,19 +21,21 @@ abstract: 'We present the first survey study of German-language counterspeech in
   participants express a clear preference for human-written counterspeech in
   real-world settings, they fail to reliably identify LLM-generated responses as
   machine-written. These findings point to the need for personalized
-  counterspeech systems that account for users'' diverse preferences, rather
-  than assuming a single universally effective response. Such systems could
-  combine LLMs'' capacity to generate high-quality counterspeech at scale with
-  human involvement.'
+  counterspeech systems that account for users' diverse preferences, rather than
+  assuming a single universally effective response. Such systems could combine
+  LLMs' capacity to generate high-quality counterspeech at scale with human
+  involvement.
 summary: ''
 tags:
 - Counterspeech
-- Toxicity
+- Online Abuse
+- Large Language Models
+- User Preferences
 categories: []
 featured: false
 url_pdf: https://aclanthology.org/2026.woah-1.39.pdf
 url_code: ''
-url_dataset: https://github.com/pi-pa/counterspeech
+url_dataset: 'https://github.com/pi-pa/counterspeech'
 url_poster: ''
 url_project: ''
 url_slides: ''
