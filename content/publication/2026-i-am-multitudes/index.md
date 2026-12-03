@@ -46,7 +46,7 @@ url_poster: ''
 url_project: ''
 url_slides: ''
 url_source: ''
-url_video: ''
+url_video: 'https://www.youtube.com/watch?v=b80gr33w-70&list=PLEYbLhRpcZbwV1EufRmuGkuiC01BQMkoG'
 socialmedia_post: "People contain multitudes, but NLP often reduces them to fixed categories. In 'I Am Multitudes' (EMNLP 2026), Muti, Bassignana & Nozza survey how identity is operationalized in NLP and propose a roadmap for treating it as relational, contextual and intersectional."
 image:
   caption: ''
