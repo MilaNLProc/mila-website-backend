@@ -1,5 +1,6 @@
-# Documentation: https://sourcethemes.com/academic/docs/managing-content/
 ---
+# Documentation: https://sourcethemes.com/academic/docs/managing-content/
+
 title: 'You Never Can Tell: A Survey of Preferences on LLM-Generated Counterspeech in an Austrian Context'
 authors:
 - Pia Pachinger
