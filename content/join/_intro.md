@@ -5,10 +5,8 @@ weight = 10  # Order that this section will appear.
 title = "Join Us!"
 +++
 
-MilaNLP is a research group at Bocconi University (Milan, Italy). Our team focuses on natural language processing, machine learning, and computational social science to understand and generate human language.
+We are a research group at Bocconi University (Milan, Italy). We focus on natural language processing, machine learning, and computational social science to understand and generate human language.
 
-We are always looking for talented students and researchers to join our team and contribute to our exciting work. Talk to us if you would like to cooperate or plan a research visit.
+If you would like to work with us, please first consider the list of currently available positions. For additional details on those positions, please use the contact form to get in touch with us.
 
-We welcome applications from talented students and researchers interested in joining our team through our advertised positions.
-
-Below is a list of currently open positions. If no positions are listed, we are not recruiting at the moment.
+**Please note: Due to the volume of requests, we only accept applications and inquiries for positions listed below. If no positions are listed, we are not currently recruiting. We cannot respond to unsolicited applications or inquiries.**
